@@ -1,4 +1,4 @@
-# cuDSS f32 uniform-batch reproducer
+# cuDSS uniform-batch f32 bug reproducer
 
 This project reproduces a cuDSS 0.8.0 single-precision uniform-batching bug. It
 solves the same 14-by-14 symmetric quasi-definite matrix in every batch member:
